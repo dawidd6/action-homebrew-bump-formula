@@ -1,8 +1,8 @@
-diff --git a/Library/Homebrew/dev-cmd/bump-formula-pr.rb b/Library/Homebrew/dev-cmd/bump-formula-pr.rb
-index 167ea9134a..e07aecfe83 100644
---- a/Library/Homebrew/dev-cmd/bump-formula-pr.rb
-+++ b/Library/Homebrew/dev-cmd/bump-formula-pr.rb
-@@ -472,6 +472,7 @@ module Homebrew
+diff --git a/Library/Homebrew/dev-cmd/bump_formula_pr/release.rb b/Library/Homebrew/dev-cmd/bump_formula_pr/release.rb
+index 7298543672..5d8fef7139 100644
+--- a/Library/Homebrew/dev-cmd/bump_formula_pr/release.rb
++++ b/Library/Homebrew/dev-cmd/bump_formula_pr/release.rb
+@@ -133,6 +133,7 @@ module Homebrew
        def check_pull_requests(formula, tap_remote_repo, state: nil, version: nil)
          tap = formula.tap
          return if tap.nil?
