@@ -107,9 +107,9 @@ Formulae using the git download strategy are exempt, as they are bumped by tag a
 - https://github.com/jesseduffield/lazygit/blob/master/.github/workflows/cd.yml
 - https://github.com/stephan-hesselmann-by/homebrew-BlueYonder/blob/master/.github/workflows/update-tap.yml
 - https://github.com/crunchtime-ali/brew-formula-updater/blob/master/.github/workflows/main.yml
-- https://github.com/asciidoc/asciidoc-py3/blob/master/.github/workflows/release.yml
+- https://github.com/asciidoc-py/asciidoc-py/blob/master/.github/workflows/release.yml
 - https://github.com/bow-swift/nef/blob/master/.github/workflows/bump-formula.yml
 - https://github.com/dandavison/delta/blob/master/.github/workflows/cd.yml
 - https://github.com/GitTools/GitVersion/blob/main/.github/workflows/homebrew.yml
 - https://github.com/wormi4ok/evernote2md/blob/master/.github/workflows/publish.yml
-- https://github.com/cloudskiff/driftctl/blob/main/.github/workflows/homebrew.yml
+- https://github.com/snyk/driftctl/blob/main/.github/workflows/homebrew.yml
